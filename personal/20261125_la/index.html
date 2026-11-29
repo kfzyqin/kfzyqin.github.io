@@ -465,6 +465,22 @@ button.stub:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover)
 .fc .warn { display: inline-block; margin-top: 10px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #9a4a00; background: #ffe7bd; }
 :root[data-theme="dark"] .fc .warn { color: #ffd18a; background: rgba(255, 190, 77, 0.16); }
 
+.eats-h { display: flex; align-items: baseline; gap: 10px; margin: 22px 0 10px; font-family: var(--f-serif); font-weight: 400; font-size: 21px; }
+.eats-h span { font-family: var(--f-body); font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-3); }
+.eats { display: grid; gap: 12px; }
+.ea { padding: 14px 16px 14px; border-radius: 18px; background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.ea-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ea-car { font-size: 12px; font-weight: 700; color: var(--teal); font-variant-numeric: tabular-nums; }
+.ea-b { padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; color: #fff; background: var(--plum); }
+.ea-b.star { background: #c8102e; }
+.ea-b.bib { background: var(--coral); }
+.ea-b.xhs { background: var(--pink); }
+.ea h4 { margin: 6px 0 0; font-family: var(--f-serif); font-weight: 400; font-size: 21px; line-height: 1.2; }
+.ea-meta { margin-top: 3px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.ea-hrs { margin-top: 6px; font-size: 13px; color: var(--ink-2); }
+.ea p { margin: 6px 0 0; font-size: 13.5px; color: var(--ink-2); }
+.ea .warn { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #9a4a00; background: #ffe7bd; }
+@media (min-width: 720px) { .eats { grid-template-columns: 1fr 1fr; } }
 .note {
     margin-top: 16px;
     padding: 16px 18px;
@@ -620,6 +636,7 @@ footer .sig { display: block; margin-bottom: 8px; font-family: var(--f-retro); f
         <a href="#day3" data-date="2026-11-28"><span class="d">SAT</span>天文台</a>
         <a href="#day4" data-date="2026-11-29"><span class="d">SUN</span>Huntington</a>
         <a href="#food">三家餐厅</a>
+        <a href="#eats">周日吃什么</a>
     </div>
 </nav>
 
@@ -1042,6 +1059,264 @@ footer .sig { display: block; margin-bottom: 8px; font-family: var(--f-retro); f
         <div class="note">
             <div class="h"><svg width="16" height="16"><use href="#i-home"/></svg>住宿位置提示</div>
             三家餐厅都在东边的 SGV。如果酒店定在 <b>Pasadena / Arcadia / SGV</b> 一片，这三顿都顺路，吃完回酒店近；代价是周五去环球早上多开约 40 分钟。如果住好莱坞 / Burbank，去环球近，但周四和周六晚餐后要开 45 分钟到 1 小时回酒店。<b>按这版行程，住 SGV 一片更省力。</b>
+        </div>
+    </section>
+
+    <!-- ================= sunday eats ================= -->
+    <section id="eats" class="reveal">
+        <div class="sec-head">
+            <div>
+                <p class="kicker">Sunday · Last day</p>
+                <h2>周日吃什么</h2>
+            </div>
+            <p>开车时间从住处出发，是不堵车的估算；周日去 Hollywood、Mid-City、DTLA 方向多算 10 到 20 分钟。评分和营业时间是 11 月 29 日查的，感恩节周末可能临时调整，出发前再看一眼 Google Maps。</p>
+        </div>
+        <h3 class="eats-h">米其林一星<span>Michelin ★</span></h3>
+        <div class="eats">
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 27 min</span><span class="ea-b star">米其林一星</span></div>
+                <h4>Holbox</h4>
+                <div class="ea-meta">墨西哥海鲜 · $25–40 · Google ★ 4.8 (3,084)</div>
+                <div class="ea-hrs">🕘 周日 11:30–21:00</div>
+                <p>在 Mercado La Paloma 美食广场里，排队点餐。炸虾 Taco、烟熏鰤鱼 Taco、生腌海鲜。开门就去</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=3655%20S%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA%2090007"><svg><use href="#i-pin"/></svg><span>3655 S Grand Ave, Los Angeles, CA 90007</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=3655%20S%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA%2090007"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="3655 S Grand Ave, Los Angeles, CA 90007"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <h3 class="eats-h">米其林必比登<span>Bib Gourmand</span></h3>
+        <div class="eats">
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 12 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Lunasia Dim Sum House</h4>
+                <div class="ea-meta">广式早茶 · $25–50 · Google ★ 4.2 (1,712)</div>
+                <div class="ea-hrs">🕘 周日 9:30–20:30</div>
+                <p>龙虾肠粉、虾饺、烧卖、叉烧包。OpenTable 可订位</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=500%20W%20Main%20St%2C%20Alhambra%2C%20CA%2091801"><svg><use href="#i-pin"/></svg><span>500 W Main St, Alhambra, CA 91801</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=500%20W%20Main%20St%2C%20Alhambra%2C%20CA%2091801"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="500 W Main St, Alhambra, CA 91801"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 16 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Chifa</h4>
+                <div class="ea-meta">秘鲁中式融合菜 · $35–55 · Google ★ 4.3 (329)</div>
+                <div class="ea-hrs">🕘 周日 10:30–15:00 · 17:30–21:00</div>
+                <p>柴火叉烧猪脸颊肉。OpenTable 可订位</p><span class="warn">周日时间来源不一致，先打电话</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=4374%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA%2090041"><svg><use href="#i-pin"/></svg><span>4374 Eagle Rock Blvd, Los Angeles, CA 90041</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=4374%20Eagle%20Rock%20Blvd%2C%20Los%20Angeles%2C%20CA%2090041"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="4374 Eagle Rock Blvd, Los Angeles, CA 90041"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 20 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Moo&#x27;s Craft Barbecue</h4>
+                <div class="ea-meta">美式烟熏牛胸肉 · $35–55 · Google ★ 4.3 (919)</div>
+                <div class="ea-hrs">🕘 周日 约 11:00–19:00</div>
+                <p>黑胡椒牛胸肉、墨西哥辣椒芝士香肠。只开周四到周日，不订位</p><span class="warn">卖完就关，早点去</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=2118%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090031"><svg><use href="#i-pin"/></svg><span>2118 N Broadway, Los Angeles, CA 90031</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=2118%20N%20Broadway%2C%20Los%20Angeles%2C%20CA%2090031"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="2118 N Broadway, Los Angeles, CA 90031"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 22 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Pizzana · Silver Lake</h4>
+                <div class="ea-meta">那不勒斯披萨 · $30–45 · Brentwood 店 Google ★ 4.4 (1,149)</div>
+                <div class="ea-hrs">🕘 周日 12:00–21:00</div>
+                <p>招牌 cacio e pepe 披萨。必比登评的是 Brentwood 店。Resy 可订，也可直接去</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=3515%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090026"><svg><use href="#i-pin"/></svg><span>3515 W Sunset Blvd, Los Angeles, CA 90026</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=3515%20W%20Sunset%20Blvd%2C%20Los%20Angeles%2C%20CA%2090026"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="3515 W Sunset Blvd, Los Angeles, CA 90026"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 24 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Maccheroni Republic</h4>
+                <div class="ea-meta">手工意大利面 · $30–45 · Google ★ 4.6 (3,186)</div>
+                <div class="ea-hrs">🕘 周日 11:00–21:30</div>
+                <p>不订位，先到先得</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=332%20S%20Broadway%2C%20Los%20Angeles%2C%20CA%2090013"><svg><use href="#i-pin"/></svg><span>332 S Broadway, Los Angeles, CA 90013</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=332%20S%20Broadway%2C%20Los%20Angeles%2C%20CA%2090013"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="332 S Broadway, Los Angeles, CA 90013"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 24 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Jon &amp; Vinny&#x27;s · Studio City</h4>
+                <div class="ea-meta">意大利美式 · $35–50 · Google ★ 4.1 (233)</div>
+                <div class="ea-hrs">🕘 周日 8:00–22:00</div>
+                <p>必比登评的是 Fairfax 老店（412 N Fairfax Ave，开车 34 分钟，4.3）。Resy 可订</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=11334%20Moorpark%20St%2C%20Studio%20City%2C%20CA%2091602"><svg><use href="#i-pin"/></svg><span>11334 Moorpark St, Studio City, CA 91602</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=11334%20Moorpark%20St%2C%20Studio%20City%2C%20CA%2091602"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="11334 Moorpark St, Studio City, CA 91602"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 25 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Mae Malai Thai House of Noodles</h4>
+                <div class="ea-meta">泰国菜 · $15–25 · Google ★ 4.5 (389)</div>
+                <div class="ea-hrs">🕘 周日 11:30–22:00</div>
+                <p>泰式船面、冬阴功面。可以直接去，有停车场</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=5445%20Hollywood%20Blvd%2C%20Los%20Angeles%2C%20CA%2090027"><svg><use href="#i-pin"/></svg><span>5445 Hollywood Blvd, Los Angeles, CA 90027</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=5445%20Hollywood%20Blvd%2C%20Los%20Angeles%2C%20CA%2090027"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="5445 Hollywood Blvd, Los Angeles, CA 90027"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 26 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>The Factory Kitchen</h4>
+                <div class="ea-meta">正宗意大利菜 · $40–60 · Google ★ 4.5 (1,100)</div>
+                <div class="ea-hrs">🕘 周日 17:00–21:00</div>
+                <p>手帕面配青酱 mandilli di seta。要订位</p><span class="warn">周日只开晚饭</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=1300%20Factory%20Pl%20%23101%2C%20Los%20Angeles%2C%20CA%2090013"><svg><use href="#i-pin"/></svg><span>1300 Factory Pl #101, Los Angeles, CA 90013</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=1300%20Factory%20Pl%20%23101%2C%20Los%20Angeles%2C%20CA%2090013"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="1300 Factory Pl #101, Los Angeles, CA 90013"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 27 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Pizzeria Bianco</h4>
+                <div class="ea-meta">窑烤披萨 · $30–45 · Google ★ 4.5 (756)</div>
+                <div class="ea-hrs">🕘 周日 11:00–16:00</div>
+                <p>Biancoverde、Wiseguy、玛格丽特。OpenTable 可订位</p><span class="warn">周日 16:00 就关</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=1320%20E%207th%20St%2C%20Ste%20100%2C%20Los%20Angeles%2C%20CA%2090021"><svg><use href="#i-pin"/></svg><span>1320 E 7th St, Ste 100, Los Angeles, CA 90021</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=1320%20E%207th%20St%2C%20Ste%20100%2C%20Los%20Angeles%2C%20CA%2090021"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="1320 E 7th St, Ste 100, Los Angeles, CA 90021"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 30 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Pizzeria Mozza</h4>
+                <div class="ea-meta">意大利菜 · $30–45 · Google ★ 4.4 (1,983)</div>
+                <div class="ea-hrs">🕘 周日 12:00–21:00</div>
+                <p>Nancy Silverton 的手工披萨，饼边起泡焦香。Resy 可订位</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=641%20N%20Highland%20Ave%2C%20Los%20Angeles%2C%20CA%2090036"><svg><use href="#i-pin"/></svg><span>641 N Highland Ave, Los Angeles, CA 90036</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=641%20N%20Highland%20Ave%2C%20Los%20Angeles%2C%20CA%2090036"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="641 N Highland Ave, Los Angeles, CA 90036"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 34 min</span><span class="ea-b bib">必比登</span></div>
+                <h4>Lalibela</h4>
+                <div class="ea-meta">埃塞俄比亚料理 · $25–40 · Google ★ 4.5 (451)</div>
+                <div class="ea-hrs">🕘 周日 11:00–21:00</div>
+                <p>kitfo（生牛肉碎），可以点辣的索马里式。不能网上订，一般直接去</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=1025%20S%20Fairfax%20Ave%2C%20Los%20Angeles%2C%20CA%2090019"><svg><use href="#i-pin"/></svg><span>1025 S Fairfax Ave, Los Angeles, CA 90019</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=1025%20S%20Fairfax%20Ave%2C%20Los%20Angeles%2C%20CA%2090019"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="1025 S Fairfax Ave, Los Angeles, CA 90019"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <h3 class="eats-h">我们找的<span>Our picks</span></h3>
+        <div class="eats">
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 5 min</span></div>
+                <h4>Lunasia Signature · Pasadena</h4>
+                <div class="ea-meta">广式早茶 · $25–50 · Google ★ 4.2 (1,462)</div>
+                <div class="ea-hrs">🕘 周日 周日时间未查到</div>
+                <p>离住处最近。这家分店不是必比登</p><span class="warn">先打电话 626-793-8822</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=865%20E%20Colorado%20Blvd%2C%20Pasadena%2C%20CA%2091101"><svg><use href="#i-pin"/></svg><span>865 E Colorado Blvd, Pasadena, CA 91101</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=865%20E%20Colorado%20Blvd%2C%20Pasadena%2C%20CA%2091101"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="865 E Colorado Blvd, Pasadena, CA 91101"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 10 min</span><span class="ea-b xhs">小红书推荐</span></div>
+                <h4>Array36 · 36宴</h4>
+                <div class="ea-meta">烤鸭 · $40–100 · Google ★ 4.1 (347)</div>
+                <div class="ea-hrs">🕘 周日 11:30–14:30 · 17:00–21:30</div>
+                <p>桌边片鸭加火焰表演，招牌烤鸭整只 $128（加鱼子酱 $188）。火焰表演每餐约 20 份，要订位</p><span class="warn">电话 626-866-0623</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=5449%20Rosemead%20Blvd%2C%20San%20Gabriel%2C%20CA%2091776"><svg><use href="#i-pin"/></svg><span>5449 Rosemead Blvd, San Gabriel, CA 91776</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=5449%20Rosemead%20Blvd%2C%20San%20Gabriel%2C%20CA%2091776"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="5449 Rosemead Blvd, San Gabriel, CA 91776"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 10 min</span></div>
+                <h4>那家小馆 Bistro Na&#x27;s</h4>
+                <div class="ea-meta">北京菜 · 人均未查 · Google ★ 4.2 (1,351)</div>
+                <div class="ea-hrs">🕘 周日 可在 OpenTable 订位</div>
+                <p>宫廷菜、脆皮虾。米其林一星是 2019–2022 年的，现在的指南里已经没有了</p>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=9055%20E%20Las%20Tunas%20Dr%2C%20Ste%20105%2C%20Temple%20City%2C%20CA%2091780"><svg><use href="#i-pin"/></svg><span>9055 E Las Tunas Dr, Ste 105, Temple City, CA 91780</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=9055%20E%20Las%20Tunas%20Dr%2C%20Ste%20105%2C%20Temple%20City%2C%20CA%2091780"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="9055 E Las Tunas Dr, Ste 105, Temple City, CA 91780"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 26 min</span></div>
+                <h4>Great White</h4>
+                <div class="ea-meta">澳式全天咖啡馆 · $40 · Google ★ 4.4 (206)</div>
+                <div class="ea-hrs">🕘 周日 8:00–22:00</div>
+                <p>Justin Bieber 吃过。16:00 前只能排队，16:00 后 Resy 可订</p><span class="warn">可能排队 2 小时</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=12103%20Ventura%20Pl%2C%20Studio%20City%2C%20CA%2091604"><svg><use href="#i-pin"/></svg><span>12103 Ventura Pl, Studio City, CA 91604</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=12103%20Ventura%20Pl%2C%20Studio%20City%2C%20CA%2091604"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="12103 Ventura Pl, Studio City, CA 91604"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
+            <article class="ea">
+                <div class="ea-top"><span class="ea-car">🚗 33 min</span><span class="ea-b xhs">小红书推荐</span></div>
+                <h4>République</h4>
+                <div class="ea-meta">法式面包 · 早午餐 · $20–70 · Google ★ 4.5 (7,456)</div>
+                <div class="ea-hrs">🕘 周日 8:00–14:00</div>
+                <p>出片。甜点主厨得过 2024 年 James Beard 奖</p><span class="warn">周日 14:00 关，没有晚饭</span>
+                <div class="loc">
+                    <a class="loc-a" href="https://www.google.com/maps/dir/?api=1&amp;destination=624%20S%20La%20Brea%20Ave%2C%20Los%20Angeles%2C%20CA%2090036"><svg><use href="#i-pin"/></svg><span>624 S La Brea Ave, Los Angeles, CA 90036</span></a>
+                    <div class="loc-b">
+                        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=624%20S%20La%20Brea%20Ave%2C%20Los%20Angeles%2C%20CA%2090036"><svg><use href="#i-nav"/></svg>导航</a>
+                        <button class="btn" type="button" data-copy="624 S La Brea Ave, Los Angeles, CA 90036"><svg><use href="#i-copy"/></svg>复制地址</button>
+                    </div>
+                </div>
+            </article>
         </div>
     </section>
 
